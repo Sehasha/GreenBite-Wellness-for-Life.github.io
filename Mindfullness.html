@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenBite | Mindfullness</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png">
+    <link rel="manifest" href="./manifest.json">
+    <link href="./mind.css" rel="stylesheet">
+    
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header class="header">
+        <nav class="navbar">
+             <div class="logo">
+                <a href="./index.html">
+                    <img src="./GreenBite Logo.png" alt="GB logo" class="logo-img">
+                </a>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./recipe.html">Recipes</a></li>
+                <li><a href="./calculator.html">Calorie Tracker</a></li>
+                <li><a href="./workout.html">Workouts</a></li>
+                <li><a href="#">Breathe & Balance</a></li>
+                <li><a href="./contactus.html">Contact Us</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+        </nav>
+    </header>
+    <!-- Hero Section -->
+<section class="mindfulness-hero">
+    <!-- Video Background -->
+    <video class="hero-video" autoplay muted loop playsinline>
+        <source src="./video.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <!-- Overlay -->
+    <div class="hero-overlay"></div>
+
+    <!-- Text -->
+    <div class="hero-text">
+        <h1>Find Your Inner Peace</h1>
+        <p>Discover tranquility through guided breathing, meditation, and mindfulness practices</p>
+    </div>
+</section>
+
+
+    <!-- Main Content -->
+    <main class="mindfulness-content">
+        <div class="container">
+            
+            <!-- Breathing Exercise Section -->
+            <section class="breathing-section">
+                <h2 class="section-title">Guided Breathing Exercise</h2>
+                <div class="breathing-container">
+                    <div class="breathing-circle-container">
+                        <div class="breathing-circle" id="breathingCircle">
+                            <div class="breathing-inner-circle">
+                                <span class="breathing-text" id="breathingText">Click to Start</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="breathing-controls">
+                        <h3>Choose Your Breathing Pattern</h3>
+                        <div class="breathing-patterns">
+                            <button class="pattern-btn active" data-pattern="4-4-4">
+                                <span class="pattern-name">Basic (4-4-4)</span>
+                                <span class="pattern-desc">Inhale 4s • Hold 4s • Exhale 4s</span>
+                            </button>
+                            <button class="pattern-btn" data-pattern="4-7-8">
+                                <span class="pattern-name">Relaxing (4-7-8)</span>
+                                <span class="pattern-desc">Inhale 4s • Hold 7s • Exhale 8s</span>
+                            </button>
+                            <button class="pattern-btn" data-pattern="box">
+                                <span class="pattern-name">Box Breathing (4-4-4-4)</span>
+                                <span class="pattern-desc">Inhale 4s • Hold 4s • Exhale 4s • Hold 4s</span>
+                            </button>
+                        </div>
+                        
+                        <div class="breathing-session-controls">
+                            <button id="startBreathingBtn" class="control-btn start-btn">Start Session</button>
+                            <button id="pauseBreathingBtn" class="control-btn pause-btn" style="display: none;">Pause</button>
+                            <button id="stopBreathingBtn" class="control-btn stop-btn" style="display: none;">Stop</button>
+                        </div>
+                        
+                        <div class="session-info">
+                            <div class="session-stats">
+                                <span>Session Time: <span id="sessionTime">0:00</span></span>
+                                <span>Breaths: <span id="breathCount">0</span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Timer Tools Section -->
+            <section class="timer-section">
+                <h2 class="section-title">Meditation & Focus Timers</h2>
+                <div class="timer-grid">
+                    
+                    <!-- Meditation Timer -->
+                    <div class="timer-card meditation-timer">
+                        <h3>Meditation Timer</h3>
+                        <div class="timer-display">
+                            <div class="time-circle">
+                                <span class="time-text" id="meditationTime">5:00</span>
+                            </div>
+                        </div>
+                        <div class="timer-presets">
+                            <button class="preset-btn active" data-time="300">5 min</button>
+                            <button class="preset-btn" data-time="600">10 min</button>
+                            <button class="preset-btn" data-time="900">15 min</button>
+                            <button class="preset-btn" data-time="1200">20 min</button>
+                            <button class="preset-btn" data-time="1800">30 min</button>
+                        </div>
+                        <div class="timer-controls">
+                            <button id="startMeditationBtn" class="timer-control-btn start">Start</button>
+                            <button id="pauseMeditationBtn" class="timer-control-btn pause" style="display: none;">Pause</button>
+                            <button id="resetMeditationBtn" class="timer-control-btn reset">Reset</button>
+                        </div>
+                    </div>
+
+                    <!-- Pomodoro Timer -->
+                    <div class="timer-card pomodoro-timer">
+                        <h3>Pomodoro Focus Timer</h3>
+                        <div class="timer-display">
+                            <div class="time-circle pomodoro-circle">
+                                <span class="time-text" id="pomodoroTime">25:00</span>
+                                <span class="timer-phase" id="pomodoroPhase">Focus</span>
+                            </div>
+                        </div>
+                        <div class="pomodoro-info">
+                            <div class="pomodoro-stats">
+                                <span>Session: <span id="pomodoroSession">1</span>/4</span>
+                                <span>Cycles: <span id="pomodoroCycles">0</span></span>
+                            </div>
+                        </div>
+                        <div class="timer-controls">
+                            <button id="startPomodoroBtn" class="timer-control-btn start">Start</button>
+                            <button id="pausePomodoroBtn" class="timer-control-btn pause" style="display: none;">Pause</button>
+                            <button id="resetPomodoroBtn" class="timer-control-btn reset">Reset</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+
+            <!-- Ambient Sounds Section -->
+            <section class="sounds-section">
+                <h2 class="section-title">Ambient Sounds</h2>
+                <div class="sounds-grid">
+                    <div class="sound-card" data-sound="rain">
+                        <div class="sound-icon">🌧️</div>
+                        <h4>Rain Sounds</h4>
+                        <button class="sound-toggle" data-sound="rain">Play</button>
+                        <div class="volume-control">
+                            <input type="range" class="volume-slider" data-sound="rain" min="0" max="100" value="50">
+                        </div>
+                    </div>
+                    
+                    <div class="sound-card" data-sound="ocean">
+                        <div class="sound-icon">🌊</div>
+                        <h4>Ocean Waves</h4>
+                        <button class="sound-toggle" data-sound="ocean">Play</button>
+                        <div class="volume-control">
+                            <input type="range" class="volume-slider" data-sound="ocean" min="0" max="100" value="50">
+                        </div>
+                    </div>
+                    
+                    <div class="sound-card" data-sound="forest">
+                        <div class="sound-icon">🌲</div>
+                        <h4>Forest Birds</h4>
+                        <button class="sound-toggle" data-sound="forest">Play</button>
+                        <div class="volume-control">
+                            <input type="range" class="volume-slider" data-sound="forest" min="0" max="100" value="50">
+                        </div>
+                    </div>
+                    
+                    <div class="sound-card" data-sound="white-noise">
+                        <div class="sound-icon">📻</div>
+                        <h4>White Noise</h4>
+                        <button class="sound-toggle" data-sound="white-noise">Play</button>
+                        <div class="volume-control">
+                            <input type="range" class="volume-slider" data-sound="white-noise" min="0" max="100" value="50">
+                        </div>
+                    </div>
+                    
+                    <div class="sound-card" data-sound="tibetan-bowls">
+                        <div class="sound-icon">🎵</div>
+                        <h4>Tibetan Bowls</h4>
+                        <button class="sound-toggle" data-sound="tibetan-bowls">Play</button>
+                        <div class="volume-control">
+                            <input type="range" class="volume-slider" data-sound="tibetan-bowls" min="0" max="100" value="50">
+                        </div>
+                    </div>
+                    
+                    <div class="sound-card" data-sound="fireplace">
+                        <div class="sound-icon">🔥</div>
+                        <h4>Fireplace</h4>
+                        <button class="sound-toggle" data-sound="fireplace">Play</button>
+                        <div class="volume-control">
+                            <input type="range" class="volume-slider" data-sound="fireplace" min="0" max="100" value="50">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="sound-master-controls">
+                    <button id="stopAllSounds" class="master-control-btn">Stop All Sounds</button>
+                    <div class="master-volume">
+                        <label>Master Volume:</label>
+                        <input type="range" id="masterVolume" min="0" max="100" value="70">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Progress Tracking Section -->
+            <section class="progress-section">
+                <h2 class="section-title">Your Mindfulness Journey</h2>
+                <div class="progress-grid">
+                    <div class="progress-card">
+                        <h4>Sessions Completed</h4>
+                        <div class="progress-stat">
+                            <span class="stat-number" id="totalSessions">0</span>
+                            <span class="stat-label">Total Sessions</span>
+                        </div>
+                    </div>
+                    
+                    <div class="progress-card">
+                        <h4>Time Practiced</h4>
+                        <div class="progress-stat">
+                            <span class="stat-number" id="totalTime">0</span>
+                            <span class="stat-label">Minutes</span>
+                        </div>
+                    </div>
+                    
+                    <div class="progress-card">
+                        <h4>Current Streak</h4>
+                        <div class="progress-stat">
+                            <span class="stat-number" id="currentStreak">0</span>
+                            <span class="stat-label">Days</span>
+                        </div>
+                    </div>
+                    
+                    <div class="progress-card">
+                        <h4>Breathing Exercises</h4>
+                        <div class="progress-stat">
+                            <span class="stat-number" id="breathingSessions">0</span>
+                            <span class="stat-label">Sessions</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="achievement-section">
+                    <h4>Recent Achievements</h4>
+                    <div class="achievements" id="achievements">
+                        <div class="achievement-placeholder">Start your first session to unlock achievements!</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Mindfulness Tips Section -->
+            <section class="tips-section">
+                <h2 class="section-title">Mindfulness Tips</h2>
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <div class="tip-icon">🧘</div>
+                        <h4>Start Small</h4>
+                        <p>Begin with just 5 minutes of meditation daily. Consistency matters more than duration when building a mindfulness practice.</p>
+                    </div>
+                    
+                    <div class="tip-card">
+                        <div class="tip-icon">🌅</div>
+                        <h4>Morning Practice</h4>
+                        <p>Try meditating first thing in the morning. It sets a calm, focused tone for your entire day and is easier to maintain as a habit.</p>
+                    </div>
+                    
+                    <div class="tip-card">
+                        <div class="tip-icon">🎯</div>
+                        <h4>Focus on Breath</h4>
+                        <p>When your mind wanders, gently return attention to your breath. This is normal and actually strengthens your mindfulness muscle.</p>
+                    </div>
+                    
+                    <div class="tip-card">
+                        <div class="tip-icon">🌿</div>
+                        <h4>Create Space</h4>
+                        <p>Find a quiet, comfortable space for practice. It doesn't need to be perfect - consistency in location helps build the habit.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Success Message -->
+    <div id="successMessage" class="success-message">
+        Session completed! Well done on your mindfulness practice.
+    </div>
+
+    <!-- Audio Elements (Hidden) -->
+    <audio id="audio-rain" loop>
+        <source src="./rain sound.mp3" type="audio/mpeg">
+    </audio>
+
+    <audio id="audio-ocean" loop>
+        <source src="./Ocean sound.mp3" type="audio/mpeg">
+    </audio>
+
+    <audio id="audio-forest" loop>
+        <source src="./Bird sound.mp3" type="audio/mpeg">
+    </audio>
+
+    <audio id="audio-white-noise" loop>
+        <source src="./White sound.mp3" type="audio/mpeg">
+    </audio>
+
+    <audio id="audio-tibetan-bowls" loop>
+        <source src="./tibetan-bowl-sound.mp3" type="audio/mpeg">
+    </audio>
+
+    <audio id="audio-fireplace" loop>
+        <source src="./fireplace sound.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Footer -->
+   <footer>
+        <div class="footer-content">
+            <div class="newsletter">
+                <h3>Stay Updated with Nutrition Tips</h3>
+                <p>Get weekly nutrition insights and healthy living tips.</p>
+                <form id="newsletterForm" class="newsletter-form">
+                    <input type="email" id="email" placeholder="Enter your email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+            
+            <div class="footer-links">
+                <a href="#privacy">Privacy Policy</a>
+                <a href="#about">About Us</a>
+                <a href="#terms">Terms of Service</a>
+                <a href="./contact.html">Contact</a>
+            </div>
+            
+            <p class="copyright">&copy; 2024 GreenBite. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+    <script src="./mind.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="GreenBite - Your complete wellness companion for nutrition, fitness, and mindful living. Healthy recipes, calorie tracking, workouts, and mindfulness tools.">
+    <title>GreenBite | Wellness for Life</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png">
+    <link rel="manifest" href="./manifest.json">
+    <link href="./cs.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navbar -->
+    <header class="header" role="banner">
+        <nav class="navbar" role="navigation" aria-label="Main navigation">
+            <div class="logo">
+                <a href="./index.html" aria-label="GreenBite Home">
+                    <img src="./GreenBite Logo.png" alt="GreenBite Logo - Wellness for Life" class="logo-img">
+                </a>
+            </div>
+            <ul class="nav-links" id="navLinks" role="menubar">
+                <li role="none"><a href="#" role="menuitem" aria-current="page">Home</a></li>
+                <li role="none"><a href="./recipe.html" role="menuitem">Recipes</a></li>
+                <li role="none"><a href="./calculator.html" role="menuitem">Calorie Tracker</a></li>
+                <li role="none"><a href="./workout.html" role="menuitem">Workouts</a></li>
+                <li role="none"><a href="./Mindfullness.html" role="menuitem">Breathe & Balance</a></li>
+                <li role="none"><a href="./contactus.html" role="menuitem">Contact Us</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content" role="main">
+        <!-- Hero -->
+        <section class="hero" aria-label="Welcome section">
+            <div class="overlay" aria-hidden="true"></div>
+            <div class="hero-content">
+                <h2 class="welcome">Welcome to GreenBite</h2>
+                <h1 id="slogan">Healthy Living, One Bite at a Time</h1>
+                <p>Empowering you with mindful eating, workouts, and wellness tips.</p>
+                <a href="./calculator.html" class="btn" aria-label="Start your wellness journey with our calorie calculator">Start Your Journey</a>
+            </div>
+        </section>
+
+        <!-- Health Tips -->
+        <section class="tip" aria-label="Daily health tips">
+            <div class="container">
+                <h2 class="tip-title">Health Tip of the Day</h2>
+                <div class="health-tips" id="health-tips" role="region" aria-live="polite" aria-label="Rotating health tips">
+                    <!-- Tips added by JavaScript-->
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Overview -->
+        <section class="features-section" aria-label="Main features">
+            <div class="container">
+                <h2 class="section-title">Everything You Need for a Healthier You</h2>
+                <div class="features-grid">
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">🍽️</div>
+                        <h3>Smart Calorie Tracking</h3>
+                        <p>Track your daily nutrition with our intelligent calorie calculator and get personalized meal recommendations.</p>
+                        <a href="./calculator.html" class="feature-link" aria-label="Try our calorie calculator">Try Calculator</a>
+                    </article>
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">💪</div>
+                        <h3>Personal Workouts</h3>
+                        <p>Get customized workout plans that fit your schedule, equipment, and fitness level.</p>
+                        <a href="./workout.html" class="feature-link" aria-label="Start a personalized workout">Start Workout</a>
+                    </article>
+                    <article class="feature-card">
+                        <div class="feature-icon" aria-hidden="true">🧘</div>
+                        <h3>Mindfulness & Balance</h3>
+                        <p>Practice breathing exercises and meditation to reduce stress and improve mental well-being.</p>
+                        <a href="./Mindfullness.html" class="feature-link" aria-label="Find balance with mindfulness exercises">Find Balance</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Daily Challenge -->
+        <section class="daily-challenge" aria-label="Daily wellness challenge">
+            <div class="daily-challenge-content">
+                <div class="challenge-card">
+                    <h2 class="challenge-title">Challenge for Today!</h2>
+                    <p id="challenge-text" aria-live="polite">Loading today's challenge...</p>
+                    <label for="challenge-complete">
+                        <input type="checkbox" id="challenge-complete" aria-describedby="challenge-text">
+                        I completed it!
+                    </label>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials-section" aria-label="User testimonials">
+            <div class="container">
+                <h2 class="section-title">What Our Users Say</h2>
+                <div class="testimonials-grid">
+                    <article class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"GreenBite completely transformed my relationship with food. The calorie tracker is so easy to use, and the recipes are actually delicious!"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar" aria-hidden="true">S</div>
+                            <div class="author-info">
+                                <span class="author-name">Sarah M.</span>
+                                <span class="author-role">Lost 15 lbs in 3 months</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"The workout generator creates perfect routines for my busy schedule. I've never been more consistent with exercise!"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar" aria-hidden="true">M</div>
+                            <div class="author-info">
+                                <span class="author-name">Mike R.</span>
+                                <span class="author-role">Fitness enthusiast</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="testimonial-card">
+                        <div class="testimonial-content">
+                            <p>"The mindfulness exercises help me stay balanced. It's like having a wellness coach in my pocket!"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-avatar" aria-hidden="true">A</div>
+                            <div class="author-info">
+                                <span class="author-name">Anna L.</span>
+                                <span class="author-role">Stress-free living</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="cta-section" aria-label="Call to action">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>Ready to Transform Your Health?</h2>
+                    <p>Join thousands of users who have already started their wellness journey with GreenBite.</p>
+                    <div class="cta-buttons">
+                        <a href="./calculator.html" class="btn btn-primary" aria-label="Start tracking your calories">Track Your Calories</a>
+                        <a href="./workout.html" class="btn btn-secondary" aria-label="Get a personalized workout plan">Get Workout Plan</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="newsletter">
+                <h3>Stay Updated with Nutrition Tips</h3>
+                <p>Get weekly nutrition insights and healthy living tips.</p>
+                <form id="newsletterForm" class="newsletter-form">
+                    <input type="email" id="email" placeholder="Enter your email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+            
+            <div class="footer-links">
+                <a href="#privacy">Privacy Policy</a>
+                <a href="#about">About Us</a>
+                <a href="#terms">Terms of Service</a>
+                <a href="./contactus.html">Contact</a>
+            </div>
+            
+            <p class="copyright">&copy; 2024 GreenBite. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

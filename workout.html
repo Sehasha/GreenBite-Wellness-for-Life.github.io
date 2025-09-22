@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenBite | Workout</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png">
+    <link rel="manifest" href="./manifest.json">
+    <link href="./work.css" rel="stylesheet">
+</head>
+<body>
+   <!-- header-->
+     <header class="header">
+        <nav class="navbar">
+             <div class="logo">
+                <a href="./index.html">
+                    <img src="./GreenBite Logo.png" alt="GB logo" class="logo-img">
+                </a>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./recipe.html">Recipes</a></li>
+                <li><a href="./calculator.html">Calorie Tracker</a></li>
+                <li><a href="#">Workouts</a></li>
+                <li><a href="./Mindfullness.html">Breathe & Balance</a></li>
+                <li><a href="./contactus.html">Contact Us</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="workout-hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-text">
+            <h1>Personalized Workout Generator</h1>
+            <p>Create custom workout plans tailored to your
+                 goals, equipment, and available time</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="workout-content">
+        <div class="container">
+            
+            <!-- Workout Generator Section -->
+            <section class="generator-section">
+                <h2 class="section-title">Generate Your Workout</h2>
+                
+                <div class="generator-container">
+                    <div class="generator-form">
+                        <form id="workoutForm">
+                            <!-- Body Part Selection -->
+                            <div class="form-group">
+                                <label>Target Body Parts</label>
+                                <div class="checkbox-grid">
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="fullbody" name="bodypart" value="fullbody">
+                                        <label for="fullbody">Full Body</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="upperbody" name="bodypart" value="upperbody">
+                                        <label for="upperbody">Upper Body</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="lowerbody" name="bodypart" value="lowerbody">
+                                        <label for="lowerbody">Lower Body</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="core" name="bodypart" value="core">
+                                        <label for="core">Core</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="arms" name="bodypart" value="arms">
+                                        <label for="arms">Arms</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="legs" name="bodypart" value="legs">
+                                        <label for="legs">Legs</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="chest" name="bodypart" value="chest">
+                                        <label for="chest">Chest</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="back" name="bodypart" value="back">
+                                        <label for="back">Back</label>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Equipment Selection -->
+                            <div class="form-group">
+                                <label>Available Equipment</label>
+                                <div class="checkbox-grid">
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="none" name="equipment" value="none" checked>
+                                        <label for="none">No Equipment</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="dumbbells" name="equipment" value="dumbbells">
+                                        <label for="dumbbells">Dumbbells</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="resistance-bands" name="equipment" value="resistance-bands">
+                                        <label for="resistance-bands">Resistance Bands</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="kettlebell" name="equipment" value="kettlebell">
+                                        <label for="kettlebell">Kettlebell</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="barbell" name="equipment" value="barbell">
+                                        <label for="barbell">Barbell</label>
+                                    </div>
+                                    <div class="checkbox-item">
+                                        <input type="checkbox" id="yoga-mat" name="equipment" value="yoga-mat">
+                                        <label for="yoga-mat">Yoga Mat</label>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Workout Duration -->
+                            <div class="form-group">
+                                <label for="duration">Workout Duration</label>
+                                <select id="duration" name="duration" required>
+                                    <option value="">Select Duration</option>
+                                    <option value="15">15 minutes</option>
+                                    <option value="30">30 minutes</option>
+                                    <option value="45">45 minutes</option>
+                                    <option value="60">60 minutes</option>
+                                </select>
+                            </div>
+
+                            <!-- Fitness Level -->
+                            <div class="form-group">
+                                <label for="level">Fitness Level</label>
+                                <select id="level" name="level" required>
+                                    <option value="">Select Level</option>
+                                    <option value="beginner">Beginner</option>
+                                    <option value="intermediate">Intermediate</option>
+                                    <option value="advanced">Advanced</option>
+                                </select>
+                            </div>
+
+                            <!-- Generate Button -->
+                            <button type="submit" class="generate-btn">Generate Workout</button>
+                        </form>
+                    </div>
+
+                    <!-- Quick Workout Options -->
+                    <div class="quick-workouts">
+                        <h3>Quick Workout Options</h3>
+                        <div class="quick-options">
+                            <button class="quick-btn" data-preset="morning">
+                                <div class="quick-icon">🌅</div>
+                                <span>Morning Energizer</span>
+                                <small>15 min • Full Body • No Equipment</small>
+                            </button>
+                            <button class="quick-btn" data-preset="strength">
+                                <div class="quick-icon">💪</div>
+                                <span>Strength Builder</span>
+                                <small>30 min • Upper Body • Dumbbells</small>
+                            </button>
+                            <button class="quick-btn" data-preset="cardio">
+                                <div class="quick-icon">❤️</div>
+                                <span>Cardio Blast</span>
+                                <small>20 min • Full Body • No Equipment</small>
+                            </button>
+                            <button class="quick-btn" data-preset="yoga">
+                                <div class="quick-icon">🧘</div>
+                                <span>Yoga Flow</span>
+                                <small>45 min • Full Body • Yoga Mat</small>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Generated Workout Display -->
+            <section class="workout-display" id="workoutDisplay" style="display: none;">
+                <h2 class="section-title">Your Personalized Workout</h2>
+                
+                <div class="workout-info">
+                    <div class="workout-stats">
+                        <div class="stat-item">
+                            <span class="stat-label">Duration</span>
+                            <span class="stat-value" id="workoutDuration">30 min</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Exercises</span>
+                            <span class="stat-value" id="exerciseCount">6</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Equipment</span>
+                            <span class="stat-value" id="workoutEquipment">None</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Level</span>
+                            <span class="stat-value" id="workoutLevel">Beginner</span>
+                        </div>
+                    </div>
+                    
+                    <div class="workout-controls">
+                        <button id="startWorkoutBtn" class="control-btn start-btn">Start Workout</button>
+                        <button id="saveWorkoutBtn" class="control-btn save-btn">Save Workout</button>
+                        <button id="regenerateBtn" class="control-btn regenerate-btn">Generate New</button>
+                    </div>
+                </div>
+
+                <div class="exercises-list" id="exercisesList">
+                    <!-- Exercises will be populated by JavaScript -->
+                </div>
+            </section>
+
+            <!-- Workout Timer Section -->
+            <section class="timer-section" id="timerSection" style="display: none;">
+                <div class="timer-container">
+                    <div class="timer-header">
+                        <h3 id="currentExerciseName">Push-ups</h3>
+                        <div class="exercise-progress">
+                            <span id="exerciseProgress">1 / 6</span>
+                        </div>
+                    </div>
+                    
+                    <div class="timer-display">
+                        <div class="timer-circle">
+                            <span class="timer-text" id="timerDisplay">00:45</span>
+                            <span class="timer-phase" id="timerPhase">Work</span>
+                        </div>
+                        <div class="timer-progress-bar">
+                            <div class="progress-fill" id="timerProgressBar"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="exercise-details">
+                        <p id="exerciseInstructions">Perform standard push-ups with proper form.</p>
+                        <div class="exercise-reps">
+                            <span id="exerciseReps">15 reps or 45 seconds</span>
+                        </div>
+                    </div>
+                    
+                    <div class="timer-controls">
+                        <button id="previousBtn" class="timer-control-btn">← Previous</button>
+                        <button id="playPauseBtn" class="timer-control-btn play-pause">Pause</button>
+                        <button id="nextBtn" class="timer-control-btn">Next →</button>
+                        <button id="stopWorkoutBtn" class="timer-control-btn stop">Stop</button>
+                    </div>
+                    
+                    <div class="workout-summary" id="workoutSummary" style="display: none;">
+                        <h4>Workout Complete!</h4>
+                        <div class="summary-stats">
+                            <div class="summary-item">
+                                <span>Total Time:</span>
+                                <span id="totalTime">30:00</span>
+                            </div>
+                            <div class="summary-item">
+                                <span>Exercises Completed:</span>
+                                <span id="completedExercises">6/6</span>
+                            </div>
+                            <div class="summary-item">
+                                <span>Calories Burned:</span>
+                                <span id="caloriesBurned">150</span>
+                            </div>
+                        </div>
+                        <button id="finishWorkoutBtn" class="control-btn finish-btn">Finish Workout</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Workout History Section -->
+            <section class="history-section">
+                <h2 class="section-title">Workout History</h2>
+                <div class="history-stats">
+                    <div class="history-stat">
+                        <div class="stat-number" id="totalWorkouts">0</div>
+                        <div class="stat-label">Total Workouts</div>
+                    </div>
+                    <div class="history-stat">
+                        <div class="stat-number" id="totalMinutes">0</div>
+                        <div class="stat-label">Minutes Exercised</div>
+                    </div>
+                    <div class="history-stat">
+                        <div class="stat-number" id="currentStreak">0</div>
+                        <div class="stat-label">Day Streak</div>
+                    </div>
+                    <div class="history-stat">
+                        <div class="stat-number" id="totalCalories">0</div>
+                        <div class="stat-label">Calories Burned</div>
+                    </div>
+                </div>
+                
+                <div class="recent-workouts">
+                    <h3>Recent Workouts</h3>
+                    <div class="workouts-list" id="recentWorkoutsList">
+                        <div class="no-workouts">No workouts completed yet. Generate your first workout above!</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Exercise Tips Section -->
+            <section class="tips-section">
+                <h2 class="section-title">Exercise Tips & Safety</h2>
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <div class="tip-icon">🏃‍♀️</div>
+                        <h4>Warm-Up First</h4>
+                        <p>Always start with a 5-10 minute warm-up to prepare your muscles and prevent injury. Light cardio and dynamic stretches work best.</p>
+                    </div>
+                    
+                    <div class="tip-card">
+                        <div class="tip-icon">🎯</div>
+                        <h4>Focus on Form</h4>
+                        <p>Proper form is more important than speed or weight. Quality movements prevent injury and ensure maximum benefit from each exercise.</p>
+                    </div>
+                    
+                    <div class="tip-card">
+                        <div class="tip-icon">💧</div>
+                        <h4>Stay Hydrated</h4>
+                        <p>Drink water before, during, and after your workout. Proper hydration supports performance and recovery.</p>
+                    </div>
+                    
+                    <div class="tip-card">
+                        <div class="tip-icon">⏰</div>
+                        <h4>Rest & Recovery</h4>
+                        <p>Allow adequate rest between sets and avoid working the same muscle groups on consecutive days. Recovery is when muscles grow stronger.</p>
+                    </div>
+                    
+                    <div class="tip-card">
+                        <div class="tip-icon">📈</div>
+                        <h4>Progressive Overload</h4>
+                        <p>Gradually increase intensity, duration, or resistance over time to continue seeing improvements in strength and fitness.</p>
+                    </div>
+                    
+                    <div class="tip-card">
+                        <div class="tip-icon">🩺</div>
+                        <h4>Listen to Your Body</h4>
+                        <p>Stop if you experience pain (different from muscle fatigue). Consult a healthcare provider before starting any new exercise program.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Success Message -->
+    <div id="successMessage" class="success-message">
+        Workout completed successfully! Great job!
+    </div>
+
+    <!-- Audio Elements -->
+    <audio id="timerBeep" preload="auto">
+        <source src="./sounds/beep.mp3" type="audio/mpeg">
+        <source src="./sounds/beep.ogg" type="audio/ogg">
+    </audio>
+    
+    <audio id="workoutComplete" preload="auto">
+        <source src="./sounds/complete.mp3" type="audio/mpeg">
+        <source src="./sounds/complete.ogg" type="audio/ogg">
+    </audio>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="newsletter">
+                <h3>Fitness & Wellness Newsletter</h3>
+                <p>Get weekly workout tips and wellness advice.</p>
+                <form id="newsletterForm" class="newsletter-form">
+                    <input type="email" id="email" placeholder="Enter your email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+            
+            <div class="footer-links">
+                <a href="#privacy">Privacy Policy</a>
+                <a href="#about">About Us</a>
+                <a href="#terms">Terms of Service</a>
+                <a href="./contact.html">Contact</a>
+            </div>
+            
+            <p class="copyright">&copy; 2024 GreenBite. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="./workscript.js"></script>
+</body>
+</html>

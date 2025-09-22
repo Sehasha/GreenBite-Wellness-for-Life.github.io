@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenBite | Recipes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png">
+    <link rel="manifest" href="./manifest.json">
+    <link href="./cs.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- header-->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <a href="./index.html">
+                    <img src="./GreenBite Logo.png" alt="GB logo" class="logo-img">
+                </a>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="#">Recipes</a></li>
+                <li><a href="./calculator.html">Calorie Tracker</a></li>
+                <li><a href="./workout.html">Workouts</a></li>
+                <li><a href="./Mindfullness.html">Breathe & Balance</a></li>
+                <li><a href="./contactus.html">Contact Us</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        </nav>
+    </header>
+
+    <section class="recipe-hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-text">
+      <h1>Discover Tasty & Healthy Recipes</h1>
+      <p>Explore the art of eating healthy...</p>
+    </div>
+    </section>
+
+    <section class="recipe-section">
+        <div class="container">
+            <h2 class="section-title">Explore our wholesome set of dishes</h2>
+
+           <!-- Search & Filter Controls -->
+            <div class="recipe-controls">
+                <div class="search-container">
+                    <input type="text" id="searchBox" placeholder="Search recipes by name or ingredient..." aria-label="Search recipes">
+                    <button id="searchBtn" aria-label="Search">🔍</button>
+                </div>
+                <div class="filter-container">
+                    <select id="categoryFilter" aria-label="Filter by category">
+                        <option value="all">All Categories</option>
+                        <option value="Breakfast">🌅 Breakfast</option>
+                        <option value="Lunch">🥗 Lunch</option>
+                        <option value="Dinner">🍽 Dinner</option>
+                        <option value="Snack">🥜 Snacks</option>
+                        <option value="Smoothie">🥤 Smoothies</option>
+                        <option value="Salad">🥬 Salads</option>
+                    </select>
+                </div>
+                <div class="results-count">
+                    <span id="resultsCount">All recipes</span>
+                </div>
+            </div>
+
+            <!-- Recipe Cards Grid -->
+            <div class="recipe-cards" id="recipeCards" role="main" aria-live="polite">
+            </div>
+
+            <!-- No Results Message -->
+            <div id="noResults" class="no-results" style="display: none;" role="alert">
+                <h3>No recipes found</h3>
+                <p>Try adjusting your search terms or selecting a different category.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recipe Modal -->
+    <div id="recipeModal" class="modal" role="dialog" aria-labelledby="recipeTitle" aria-hidden="true">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="recipeTitle"></h2>
+                <button class="close-btn" id="closeModal" aria-label="Close modal">&times;</button>
+            </div>
+            
+            <div class="modal-body">
+                <div class="recipe-image-container">
+                    <img id="recipeImage" src="" alt="Recipe Image" onerror="handleImageError(this)">
+                    <div class="recipe-category" id="recipeCategory"></div>
+                </div>
+                
+                <div class="recipe-details">
+                    <div class="recipe-info">
+                        <div class="prep-time">
+                            <strong>Prep Time:</strong> <span id="prepTime"></span>
+                        </div>
+                        <div class="servings">
+                            <strong>Servings:</strong> <span id="servings"></span>
+                        </div>
+                        <div class="difficulty">
+                            <strong>Difficulty:</strong> <span id="difficulty"></span>
+                        </div>
+                    </div>
+
+                    <div class="recipe-content">
+                        <div class="ingredients-section">
+                            <h3>📋 Ingredients</h3>
+                            <ul id="ingredientsList" class="ingredients-list"></ul>
+                        </div>
+                        
+                        <div class="instructions-section">
+                            <h3>👩‍🍳 Instructions</h3>
+                            <ol id="instructionsList" class="instructions-list"></ol>
+                        </div>
+                        
+                        <div class="nutrition-section">
+                            <h3>📊 Nutrition Information</h3>
+                            <table id="nutritionTable" class="nutrition-table">
+                                <thead>
+                                    <tr>
+                                        <th>Nutrient</th>
+                                        <th>Amount</th>
+                                        <th>Unit</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr><td>Calories</td><td id="calories"></td><td>kcal</td></tr>
+                                    <tr><td>Protein</td><td id="protein"></td><td>g</td></tr>
+                                    <tr><td>Carbohydrates</td><td id="carbs"></td><td>g</td></tr>
+                                    <tr><td>Fat</td><td id="fat"></td><td>g</td></tr>
+                                    <tr><td>Fiber</td><td id="fiber"></td><td>g</td></tr>
+                                    <tr><td>Sugar</td><td id="sugar"></td><td>g</td></tr>
+                                    <tr><td>Sodium</td><td id="sodium"></td><td>mg</td></tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <div class="recipe-actions">
+                            <button id="saveRecipe" class="action-btn save-btn" aria-label="Save this recipe">💾 Save Recipe</button>
+                            <button id="printRecipe" class="action-btn print-btn" aria-label="Print this recipe">🖨 Print Recipe</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Success Message -->
+    <div id="successMessage" class="success-message" role="alert" aria-live="polite">
+        Recipe saved successfully!
+    </div>
+
+    <!-- Footer -->
+     <footer>
+        <div class="footer-content">
+            <div class="newsletter">
+                <h3>Stay Updated with Nutrition Tips</h3>
+                <p>Get weekly nutrition insights and healthy living tips.</p>
+                <form id="newsletterForm" class="newsletter-form">
+                    <input type="email" id="email" placeholder="Enter your email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+            
+            <div class="footer-links">
+                <a href="#privacy">Privacy Policy</a>
+                <a href="#about">About Us</a>
+                <a href="#terms">Terms of Service</a>
+                <a href="./contactus.html">Contact</a>
+            </div>
+            
+            <p class="copyright">&copy; 2024 GreenBite. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="./recipe.js"></script>
+</body>
+</html>

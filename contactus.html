@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GreenBite | Contact Us</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="./favicon-16x16.png">
+    <link rel="manifest" href="./manifest.json">
+    <link rel="stylesheet" href="./contact.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+             <div class="logo">
+                <a href="./index.html">
+                    <img src="./GreenBite Logo.png" alt="GB logo" class="logo-img">
+                </a>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="./index.html">Home</a></li>
+                <li><a href='./recipe.html'>Recipes</a></li>
+                <li><a href="./calculator.html">Calorie Tracker</a></li>
+                <li><a href='./workout.html'>Workouts</a></li>
+                <li><a href="./Mindfullness.html">Breathe & Balance</a></li>
+                <li><a href="#">Contact Us</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+        </nav>
+    </header>
+    <main class="main-content">
+        <div class="container">
+            <!-- Hero Section -->
+            <section class="page-header">
+                <h1>Let's Connect</h1>
+                <p>We're here to support your wellness journey. Drop us a line with any questions, suggestions, or just to say hello!</p>
+            </section>
+
+            <!-- Contact Form & Info Section -->
+            <section class="contact-section">
+                <div class="form-wrapper">
+                    <h2>Send us a Message</h2>
+                    <div id="successMsg" class="success-message">
+                        <span class="success-icon">✓</span>
+                        Thanks for reaching out! We'll get back to you within 24 hours.
+                    </div>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for='name'>Your Name</label>
+                                <input type="text" id='name' name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type='email' id="email" name='email'required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">What's this about?</label>
+                            <select id="subject" name='subject' required>
+                                <option value="">Choose a topic...</option>
+                                <option value='general'>Just saying hi</option>
+                                <option value="nutrition">Need nutrition advice</option>
+                                <option value='recipes'>Recipe questions</option>
+                                <option value="technical">Technical help</option>
+                                <option value='partnership'>Business inquiries</option>
+                                <option value="feedback">Feedback & suggestions</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id='message' name="message" placeholder="Tell us what's on your mind..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">
+                            <span class="btn-text">Send Message</span>
+                            <span class="btn-loading">Sending...</span>
+                        </button>
+                    </form>
+                </div>
+
+                <div class="contact-info">
+                    <h2>Get in Touch</h2>
+                    <p class="contact-intro">We're always excited to hear from our community!</p>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">📍</div>
+                        <div class="info-content">
+                            <h3>Visit Us</h3>
+                            <p>123 Peradeniya Road<br>Kandy, Sri Lanka</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">📞</div>
+                        <div class="info-content">
+                            <h3>Call Us</h3>
+                            <p>+94 777 111 111</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">✉️</div>
+                        <div class="info-content">
+                            <h3>Email Us</h3>
+                            <p>hello@greenbite.com</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">⏰</div>
+                        <div class="info-content">
+                            <h3>Response Time</h3>
+                            <p>Usually within 24 hours</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Map & FAQ Section -->
+            <section class="map-faq-section">
+                <div class="map-container">
+                    <div class="map-header">
+                        <h2>Come Say Hi!</h2>
+                        <p>Drop by our office in the world heritage city of Kandy for a free chat and guidance</p>
+                    </div>
+                    <div class="map-wrapper">
+                        <iframe class="map-frame" 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15830.234567890123!2d80.6337!3d7.2906!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ae368a3f0c8b7c5%3A0x1234567890abcdef!2sKandy%2C%20Sri%20Lanka!5e0!3m2!1sen!2slk!4v1234567890123!5m2!1sen!2slk"
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+
+                <div class="faq-wrapper">
+                    <h2>Common Questions</h2>
+                    <p class="faq-intro">Here are some things people ask us:</p>
+
+                    <div class="faq-list">
+                        <div class="faq-item">
+                            <button class="faq-question" data-faq="0">
+                                <span>What exactly does GreenBite do?</span>
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>We're your friendly neighborhood wellness companion! We offer personalized nutrition guidance, delicious healthy recipes, workout routines, and mindfulness practices. Think of us as your one-stop shop for living your healthiest, happiest life.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-question" data-faq="1">
+                                <span>How fast do you usually respond?</span>
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>We're pretty quick! Most messages get a response within 24 hours on weekdays. If it's urgent, give us a ring at +94 777 111 111 and we'll chat right away.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-question" data-faq="2">
+                                <span>Can you help with special diets?</span>
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Absolutely! Whether you're vegan, keto, gluten-free, or have other dietary needs, we've got you covered. Just let us know what works for you when you get in touch.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-question" data-faq="3">
+                                <span>Can I book a consultation?</span>
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Of course! We do both in-person sessions at our Kandy office and virtual consultations. Just mention it in your message and we'll set something up that works for both of us.</p>
+                            </div>
+                        </div>
+
+                        <div class="faq-item">
+                            <button class="faq-question" data-faq="4">
+                                <span>What makes you different?</span>
+                                <span class="faq-icon">+</span>
+                            </button>
+                            <div class="faq-answer">
+                                <p>Great question! We believe wellness isn't just about what you eat or how much you exercise. We look at the whole picture - nutrition, fitness, mental health, and lifestyle. Plus, we're all about sustainable changes that actually stick, not crazy fad diets.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- What We Offer Section -->
+            <section class="offerings-section">
+                <h2>What We're All About</h2>
+                <div class="offerings-grid">
+                    <div class="offering-card">
+                        <div class="offering-icon">🥗</div>
+                        <h3>Fresh Recipes Weekly</h3>
+                        <p>New healthy recipes that actually taste amazing, delivered every week</p>
+                    </div>
+                    <div class="offering-card">
+                        <div class="offering-icon">💪</div>
+                        <h3>Smart Fitness Tips</h3>
+                        <p>Workout routines and fitness advice that fit into real life</p>
+                    </div>
+                    <div class="offering-card">
+                        <div class="offering-icon">🧠</div>
+                        <h3>Mindful Living</h3>
+                        <p>Mental health and mindfulness practices for a balanced life</p>
+                    </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="newsletter">
+                <h3>Stay Updated with GreenBite</h3>
+                <p>Get the latest recipes, nutrition tips, and wellness insights delivered to your inbox.</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" id="footerEmail" placeholder="Enter your email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">About Us</a>
+                <a href="#">Contact</a>
+                <a href="#">Blog</a>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2024 GreenBite. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./contactfile.js"></script>
+</body>
+</html>
